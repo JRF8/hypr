@@ -206,6 +206,12 @@ hl.window_rule({
 	float = true,
 })
 
+hl.window_rule({
+	name = "no-inhibit-virt-viewer",
+	match = { class = "^virt-viewer$" },
+	no_shortcuts_inhibit = true,
+})
+
 hl.config({
 	input = {
 		kb_options = "caps:none",
