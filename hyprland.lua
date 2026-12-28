@@ -90,6 +90,7 @@ hl.env("HYPRCURSOR_SIZE", "24")
 ---- LOOK AND FEEL ----
 -----------------------
 lookandfeel.setup()
+lookandfeel.dms_settings()
 
 ----------------
 ----  MISC  ----
